@@ -48,7 +48,7 @@ A modern Windows launcher that automatically sets up, updates, builds, and launc
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [AmericasLauncher-Setup-x64.7z](../../releases) | Run installer → launch Americas Launcher |
+| **Windows x64** | [AmericasLauncher-v2.2.2-win-x64.7z](../../releases) | Run installer → launch Americas Launcher |
 | **macOS Apple Silicon** | [AmericasLauncher-macOS-arm64.dmg](../../releases) | Open DMG → drag to Applications |
 
 ## Usage
